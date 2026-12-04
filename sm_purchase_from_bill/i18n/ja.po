@@ -1,0 +1,107 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-04 01:04+0000\n"
+"PO-Revision-Date: 2026-12-04 01:04+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: \n"
+
+#. module: sm_purchase_from_bill
+#: model_terms:ir.ui.view,arch_db:sm_purchase_from_bill.view_invoice_purchase_conversion
+msgid "<span class=\"o_stat_text\">Purchase Order</span>"
+msgstr "<span class=\"o_stat_text\">注文書</span>"
+
+#. module: sm_purchase_from_bill
+#. odoo-python
+#: code:addons/sm_purchase_from_bill/models/workflow.py:0
+msgid "Choose a customer invoice or vendor bill that is not cancelled."
+msgstr "キャンセルされていない顧客請求書または仕入先請求書を選択してください。"
+
+#. module: sm_purchase_from_bill
+#: model_terms:ir.ui.view,arch_db:sm_purchase_from_bill.view_invoice_purchase_conversion
+msgid "Create PO"
+msgstr "購買オーダーを作成"
+
+#. module: sm_purchase_from_bill
+#: model:ir.model.fields,field_description:sm_purchase_from_bill.field_account_move__display_name
+#: model:ir.model.fields,field_description:sm_purchase_from_bill.field_purchase_order__display_name
+msgid "Display Name"
+msgstr "表示名"
+
+#. module: sm_purchase_from_bill
+#. odoo-python
+#: code:addons/sm_purchase_from_bill/models/workflow.py:0
+msgid "Draft Invoice / Bill"
+msgstr "請求書草案/請求書"
+
+#. module: sm_purchase_from_bill
+#: model:ir.model.fields,field_description:sm_purchase_from_bill.field_account_bank_statement_line__sm_bill_purchase_id
+#: model:ir.model.fields,field_description:sm_purchase_from_bill.field_account_move__sm_bill_purchase_id
+msgid "Generated Purchase Order"
+msgstr "生成された発注書"
+
+#. module: sm_purchase_from_bill
+#: model:ir.model.fields,field_description:sm_purchase_from_bill.field_account_move__id
+#: model:ir.model.fields,field_description:sm_purchase_from_bill.field_purchase_order__id
+msgid "ID"
+msgstr "ID"
+
+#. module: sm_purchase_from_bill
+#: model:ir.model,name:sm_purchase_from_bill.model_account_move
+msgid "Journal Entry"
+msgstr "仕訳"
+
+#. module: sm_purchase_from_bill
+#: model:ir.model,name:sm_purchase_from_bill.model_purchase_order
+msgid "Purchase Order"
+msgstr "購買オーダ"
+
+#. module: sm_purchase_from_bill
+#. odoo-python
+#: code:addons/sm_purchase_from_bill/models/workflow.py:0
+msgid "Purchase Orders"
+msgstr "購買オーダ"
+
+#. module: sm_purchase_from_bill
+#. odoo-python
+#: code:addons/sm_purchase_from_bill/models/workflow.py:0
+msgid "Select a partner and invoice product lines with positive quantities."
+msgstr "パートナーを選択し、正の数量の製品ラインを請求します。"
+
+#. module: sm_purchase_from_bill
+#. odoo-python
+#: code:addons/sm_purchase_from_bill/models/workflow.py:0
+msgid "Select an invoice from your allowed companies."
+msgstr "許可された会社から請求書を選択します。"
+
+#. module: sm_purchase_from_bill
+#: model:ir.model.fields,field_description:sm_purchase_from_bill.field_purchase_order__sm_bill_source_count
+msgid "Source Invoice / Bill Count"
+msgstr "ソース請求書/請求書数"
+
+#. module: sm_purchase_from_bill
+#. odoo-python
+#: code:addons/sm_purchase_from_bill/models/workflow.py:0
+#: model:ir.model.fields,field_description:sm_purchase_from_bill.field_purchase_order__sm_bill_source_ids
+#: model_terms:ir.ui.view,arch_db:sm_purchase_from_bill.view_purchase_invoice_sources
+msgid "Source Invoices / Bills"
+msgstr "請求書/請求書のソース"
+
+#. module: sm_purchase_from_bill
+#. odoo-python
+#: code:addons/sm_purchase_from_bill/models/workflow.py:0
+msgid "You need Purchase access to create purchase orders."
+msgstr "注文書を作成するには購入アクセス権が必要です。"
+
+#. module: sm_purchase_from_bill
+#. odoo-python
+#: code:addons/sm_purchase_from_bill/models/workflow.py:0
+msgid "id"
+msgstr "ID"

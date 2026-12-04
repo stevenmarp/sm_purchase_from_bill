@@ -1,0 +1,110 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-04 01:04+0000\n"
+"PO-Revision-Date: 2026-12-04 01:04+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: \n"
+
+#. module: sm_purchase_from_bill
+#: model_terms:ir.ui.view,arch_db:sm_purchase_from_bill.view_invoice_purchase_conversion
+msgid "<span class=\"o_stat_text\">Purchase Order</span>"
+msgstr "<span class=\"o_stat_text\">Ordine d'acquisto</span>"
+
+#. module: sm_purchase_from_bill
+#. odoo-python
+#: code:addons/sm_purchase_from_bill/models/workflow.py:0
+msgid "Choose a customer invoice or vendor bill that is not cancelled."
+msgstr ""
+"Scegli una fattura cliente o una fattura fornitore che non sia annullata."
+
+#. module: sm_purchase_from_bill
+#: model_terms:ir.ui.view,arch_db:sm_purchase_from_bill.view_invoice_purchase_conversion
+msgid "Create PO"
+msgstr "Crea ordine d'acquisto"
+
+#. module: sm_purchase_from_bill
+#: model:ir.model.fields,field_description:sm_purchase_from_bill.field_account_move__display_name
+#: model:ir.model.fields,field_description:sm_purchase_from_bill.field_purchase_order__display_name
+msgid "Display Name"
+msgstr "Nome visualizzato"
+
+#. module: sm_purchase_from_bill
+#. odoo-python
+#: code:addons/sm_purchase_from_bill/models/workflow.py:0
+msgid "Draft Invoice / Bill"
+msgstr "Progetto di fattura/fattura"
+
+#. module: sm_purchase_from_bill
+#: model:ir.model.fields,field_description:sm_purchase_from_bill.field_account_bank_statement_line__sm_bill_purchase_id
+#: model:ir.model.fields,field_description:sm_purchase_from_bill.field_account_move__sm_bill_purchase_id
+msgid "Generated Purchase Order"
+msgstr "Ordine d'acquisto generato"
+
+#. module: sm_purchase_from_bill
+#: model:ir.model.fields,field_description:sm_purchase_from_bill.field_account_move__id
+#: model:ir.model.fields,field_description:sm_purchase_from_bill.field_purchase_order__id
+msgid "ID"
+msgstr "ID"
+
+#. module: sm_purchase_from_bill
+#: model:ir.model,name:sm_purchase_from_bill.model_account_move
+msgid "Journal Entry"
+msgstr "Registrazione contabile"
+
+#. module: sm_purchase_from_bill
+#: model:ir.model,name:sm_purchase_from_bill.model_purchase_order
+msgid "Purchase Order"
+msgstr "Ordine di acquisto"
+
+#. module: sm_purchase_from_bill
+#. odoo-python
+#: code:addons/sm_purchase_from_bill/models/workflow.py:0
+msgid "Purchase Orders"
+msgstr "Ordini di acquisto"
+
+#. module: sm_purchase_from_bill
+#. odoo-python
+#: code:addons/sm_purchase_from_bill/models/workflow.py:0
+msgid "Select a partner and invoice product lines with positive quantities."
+msgstr ""
+"Selezionare un partner e fatturare le linee di prodotti con quantità "
+"positive."
+
+#. module: sm_purchase_from_bill
+#. odoo-python
+#: code:addons/sm_purchase_from_bill/models/workflow.py:0
+msgid "Select an invoice from your allowed companies."
+msgstr "Seleziona una fattura dalle aziende consentite."
+
+#. module: sm_purchase_from_bill
+#: model:ir.model.fields,field_description:sm_purchase_from_bill.field_purchase_order__sm_bill_source_count
+msgid "Source Invoice / Bill Count"
+msgstr "Fattura di origine/Conteggio fatture"
+
+#. module: sm_purchase_from_bill
+#. odoo-python
+#: code:addons/sm_purchase_from_bill/models/workflow.py:0
+#: model:ir.model.fields,field_description:sm_purchase_from_bill.field_purchase_order__sm_bill_source_ids
+#: model_terms:ir.ui.view,arch_db:sm_purchase_from_bill.view_purchase_invoice_sources
+msgid "Source Invoices / Bills"
+msgstr "Fatture/fatture di origine"
+
+#. module: sm_purchase_from_bill
+#. odoo-python
+#: code:addons/sm_purchase_from_bill/models/workflow.py:0
+msgid "You need Purchase access to create purchase orders."
+msgstr "Per creare ordini di acquisto è necessario l'accesso all'acquisto."
+
+#. module: sm_purchase_from_bill
+#. odoo-python
+#: code:addons/sm_purchase_from_bill/models/workflow.py:0
+msgid "id"
+msgstr "ID"
